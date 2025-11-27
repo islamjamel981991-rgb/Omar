@@ -1,0 +1,8 @@
+{
+  "name": "Omar Vision",
+  "description": "A comprehensive computer vision suite powered by Gemini 2.5, featuring over 50 distinct analysis tools including object detection, face analysis, OCR, and scene understanding.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
